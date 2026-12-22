@@ -99,6 +99,14 @@ http://localhost:3000
 
 Open `frontend/index.html` in a browser. The frontend communicates with the backend at `http://localhost:3000`.
 
+## Frontend Environment Configuration
+
+The current frontend is built with plain HTML and JavaScript, so it does not automatically load `.env` files. The API URL is currently defined in `frontend/script.js` through `API_BASE_URL`.
+
+If the backend runs on another host or port, update the API URL in `frontend/script.js` before opening the frontend. Do not place passwords, database credentials, or private API keys in frontend files because browser code is publicly visible.
+
+If environment-based frontend configuration is needed later, use a build tool such as Vite and expose only non-secret values, for example a public API base URL.
+
 ## Important Notes
 
 - The current database configuration is designed for local Windows SQL Server usage.
