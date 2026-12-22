@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Human Behavioral DB | Yönetim & Analiz Paneli</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- SOL MENÜ (SIDEBAR) -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div>Human <span>Behavior</span> DB</div>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item active" data-target="project-info">
+          Proje Tanıtımı
+        </li>
+        <li class="nav-item" data-target="dashboard">Ana Dashboard</li>
+        <li class="nav-item" data-target="sql-panel">SQL Analiz Paneli</li>
+        <li class="nav-item" data-target="crud-panel">Veri Yönetimi (CRUD)</li>
+        <li class="nav-item" data-target="business-rules">
+          İş Kuralları & Test
+        </li>
+        <li class="nav-item" data-target="schema-info">
+          Veritabanı & ER Yapısı
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ANA İÇERİK ALANI -->
+    <main class="main-content">
+      <!-- 0. SEKME: Proje Tanıtım Bölümü -->
+      <section id="project-info" class="page-section">
+        <div class="page-header">
+          <h1>Proje Hakkında</h1>
+          <p>
+            Dijital davranışlar, cihaz kullanımı, uyku düzeni ve bireysel iyi
+            oluş arasındaki ilişkilerin veri analizi ile incelenmesi.
+          </p>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="card project-hero">
+          <div class="project-hero-content">
+            <span class="badge">DATA ANALYTICS PROJECT</span>
+
+            <h2>Dijital Davranış ve Wellbeing Analiz Sistemi</h2>
+
+            <p>
+              Bu proje, kullanıcıların dijital cihaz kullanım alışkanlıklarını,
+              günlük aktivitelerini, uyku sürelerini ve wellbeing skorlarını
+              ilişkisel bir veritabanı üzerinden analiz etmeyi amaçlamaktadır.
+            </p>
+
+            <p>
+              SQL sorguları, dinamik filtreleme, istatistiksel hesaplamalar ve
+              veri görselleştirme yöntemleri kullanılarak veriler anlamlı
+              bilgilere dönüştürülmektedir.
+            </p>
+
+            <div class="project-hero-actions">
+              <button
+                type="button"
+                onclick="
+                  document
+                    .querySelector('[data-target=&quot;dashboard&quot;]')
+                    .click()
+                "
+              >
+                Analiz Paneline Git
+              </button>
+            </div>
+          </div>
+
+          <div class="project-hero-visual">
+            <div class="visual-circle circle-one"></div>
+            <div class="visual-circle circle-two"></div>
+            <div class="visual-center">
+              <span>DATA</span>
+              <strong>ANALYTICS</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Statistics -->
+        <div class="project-stats-grid">
+          <div class="card project-stat-card">
+            <span class="badge">DATABASE</span>
+            <h2>9</h2>
+            <p>İlişkisel veri tablosu</p>
+          </div>
+
+          <div class="card project-stat-card">
+            <span class="badge">ANALYSIS</span>
+            <h2>30+</h2>
+            <p>SQL analiz sorgusu</p>
+          </div>
+
+          <div class="card project-stat-card">
+            <span class="badge">VISUALIZATION</span>
+            <h2>5</h2>
+            <p>Veri görselleştirme yöntemi</p>
+          </div>
+
+          <div class="card project-stat-card">
+            <span class="badge">INTERACTION</span>
+            <h2>Dynamic</h2>
+            <p>Dinamik veri filtreleme</p>
+          </div>
+        </div>
+
+        <!-- Project Objectives -->
+        <div class="card project-content-card">
+          <span class="badge">01 · PROJECT OBJECTIVES</span>
+          <h3>Projenin Amaçları</h3>
+
+          <div class="project-objectives-grid">
+            <div class="objective-item">
+              <span class="objective-number">01</span>
+              <div>
+                <h4>Dijital Kullanım Analizi</h4>
+                <p>
+                  Kullanıcıların cihaz kullanım sürelerini ve günlük dijital
+                  aktivitelerini incelemek.
+                </p>
+              </div>
+            </div>
+
+            <div class="objective-item">
+              <span class="objective-number">02</span>
+              <div>
+                <h4>Uyku ve Wellbeing Analizi</h4>
+                <p>
+                  Uyku süresi, gece cihaz kullanımı ve wellbeing skorları
+                  arasındaki ilişkileri değerlendirmek.
+                </p>
+              </div>
+            </div>
+
+            <div class="objective-item">
+              <span class="objective-number">03</span>
+              <div>
+                <h4>Davranışsal Karşılaştırmalar</h4>
+                <p>
+                  Yaş, cinsiyet ve meslek gibi değişkenlere göre kullanıcı
+                  davranışlarını karşılaştırmak.
+                </p>
+              </div>
+            </div>
+
+            <div class="objective-item">
+              <span class="objective-number">04</span>
+              <div>
+                <h4>Veriye Dayalı İçgörüler</h4>
+                <p>
+                  SQL ve görselleştirme yöntemleriyle verileri analiz edilebilir
+                  sonuçlara dönüştürmek.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database Structure -->
+        <div class="card project-content-card">
+          <span class="badge">02 · DATABASE ARCHITECTURE</span>
+          <h3>Veritabanı Mimarisi</h3>
+          <p>
+            Sistem, kullanıcı bilgileri ile günlük oturum, cihaz kullanımı,
+            aktivite ve wellbeing verilerini birbirine bağlayan ilişkisel bir
+            veritabanı yapısı kullanmaktadır.
+          </p>
+
+          <div class="database-grid">
+            <div class="database-item">
+              <strong>Kullanicilar</strong>
+              <span>Kullanıcı profilleri</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Meslekler</strong>
+              <span>Meslek bilgileri</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Egitim_Seviyeleri</strong>
+              <span>Eğitim seviyeleri</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Gunluk_Oturumlar</strong>
+              <span>Günlük oturum kayıtları</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Cihaz_Turleri</strong>
+              <span>Cihaz kategorileri</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Kullanici_Cihazlari</strong>
+              <span>Kullanıcı ve cihaz ilişkisi</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Cihaz_Kullanim_Detaylari</strong>
+              <span>Cihaz kullanım ölçümleri</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Oturum_Aktiviteleri</strong>
+              <span>Aktivite süreleri</span>
+            </div>
+
+            <div class="database-item">
+              <strong>Uyku_Ve_Wellbeing</strong>
+              <span>Uyku ve wellbeing ölçümleri</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technologies -->
+        <div class="card project-content-card">
+          <span class="badge">03 · TECHNOLOGIES</span>
+          <h3>Kullanılan Teknolojiler</h3>
+
+          <div class="technology-grid">
+            <div class="technology-item">
+              <strong>Microsoft SQL Server</strong>
+              <span>Veritabanı yönetimi ve SQL sorguları</span>
+            </div>
+
+            <div class="technology-item">
+              <strong>Node.js</strong>
+              <span>Backend ve API işlemleri</span>
+            </div>
+
+            <div class="technology-item">
+              <strong>Express.js</strong>
+              <span>HTTP endpoint yönetimi</span>
+            </div>
+
+            <div class="technology-item">
+              <strong>JavaScript</strong>
+              <span>Dinamik arayüz ve veri işleme</span>
+            </div>
+
+            <div class="technology-item">
+              <strong>Chart.js</strong>
+              <span>Veri görselleştirme</span>
+            </div>
+
+            <div class="technology-item">
+              <strong>HTML & CSS</strong>
+              <span>Kullanıcı arayüzü tasarımı</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Analysis Process -->
+        <div class="card project-content-card">
+          <span class="badge">04 · ANALYTICAL WORKFLOW</span>
+          <h3>Analiz Süreci</h3>
+
+          <div class="workflow">
+            <div class="workflow-step">
+              <span>01</span>
+              <div>
+                <h4>Veritabanı</h4>
+                <p>İlişkisel tablolar ve veri yapısı.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <span>02</span>
+              <div>
+                <h4>SQL Sorguları</h4>
+                <p>Verilerin seçilmesi, filtrelenmesi ve birleştirilmesi.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <span>03</span>
+              <div>
+                <h4>Backend İşlemleri</h4>
+                <p>SQL sorgularının API üzerinden yürütülmesi.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <span>04</span>
+              <div>
+                <h4>Veri Görselleştirme</h4>
+                <p>Analiz sonuçlarının grafiklere dönüştürülmesi.</p>
+              </div>
+            </div>
+
+            <div class="workflow-step">
+              <span>05</span>
+              <div>
+                <h4>Dinamik Analiz</h4>
+                <p>Filtreler aracılığıyla sonuçların incelenmesi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-footer">
+          <h3>Veriyi anlamlı bilgiye dönüştürün.</h3>
+          <p>
+            SQL sorgularını inceleyin, analizleri çalıştırın ve veriler
+            arasındaki ilişkileri keşfedin.
+          </p>
+        </div>
+      </section>
+
+      <!-- 1. SEKME: ANA DASHBOARD -->
+      <section id="dashboard" class="page-section active">
+        <div class="page-header">
+          <h1>Ana Yönetim ve Analiz Paneli</h1>
+          <p>
+            Veritabanından dinamik çekilen özet metrikler, filtreler ve 5 temel
+            görselleştirme alanı.
+          </p>
+        </div>
+        <section class="card placeholder-box dashboard-filters">
+          <div class="filter-heading">
+            <div>
+              <span class="badge">9.4 Dynamic Filtering</span>
+              <h3>Dinamik Filtreleme</h3>
+              <p>Dashboard verilerini seçilen kriterlere göre filtreleyin.</p>
+            </div>
+          </div>
+
+          <div class="filters-grid">
+            <div class="filter-group">
+              <label for="startDate">Başlangıç Tarihi</label>
+              <input type="date" id="startDate" />
+            </div>
+
+            <div class="filter-group">
+              <label for="endDate">Bitiş Tarihi</label>
+              <input type="date" id="endDate" />
+            </div>
+
+            <div class="filter-group">
+              <label for="ageGroup">Yaş Grubu</label>
+              <select id="ageGroup">
+                <option value="">Tüm Yaş Grupları</option>
+                <option value="18-24">18–24</option>
+                <option value="25-34">25–34</option>
+                <option value="35-44">35–44</option>
+                <option value="45+">45 ve üzeri</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="gender">Cinsiyet</label>
+              <select id="gender">
+                <option value="">Tüm Cinsiyetler</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="job">Meslek</label>
+              <select id="job">
+                <option value="">Tüm Meslekler</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-actions">
+            <button type="button" id="applyFilters" class="filter-btn">
+              Filtrele
+            </button>
+
+            <button type="button" id="resetFilters" class="reset-btn">
+              Temizle
+            </button>
+          </div>
+
+          <p id="filterStatus" class="filter-status" aria-live="polite"></p>
+        </section>
+        <!-- 5 KPI Kartı -->
+
+        <div class="kpi-grid">
+          <div class="card placeholder-box">
+            <span class="badge">KPI 1</span>
+            <h4>Toplam Katılımcı</h4>
+            <h2 id="toplam-kullanici">150.000</h2>
+            <p><code>SELECT COUNT(*) FROM Kullanicilar</code></p>
+          </div>
+
+          <div class="card placeholder-box">
+            <span class="badge">KPI 2</span>
+            <h4>Ortalama Uyku Süresi</h4>
+            <h2 id="ort-uyku">6.6 Saat</h2>
+            <p>
+              <code
+                >SELECT ROUND(AVG(uyku_suresi_saat), 2) FROM
+                Uyku_Ve_Wellbeing</code
+              >
+            </p>
+          </div>
+
+          <div class="card placeholder-box">
+            <span class="badge">KPI 3</span>
+            <h4>Ortalama Wellbeing Skoru</h4>
+            <h2 id="ort-wellbeing">51.81</h2>
+            <p>
+              <code
+                >SELECT ROUND(AVG(wellbeing_skoru), 2) FROM
+                Uyku_Ve_Wellbeing</code
+              >
+            </p>
+          </div>
+
+          <div class="card placeholder-box">
+            <span class="badge">KPI 4</span>
+            <h4>En Baskın Aktivite</h4>
+            <h2 id="baskin-aktivite">Üretkenlik</h2>
+            <p>
+              <code
+                >GROUP BY ak.kategori_adi ORDER BY SUM(oa.sure_dakika)
+                DESC</code
+              >
+            </p>
+          </div>
+
+          <div class="card placeholder-box">
+            <span class="badge">KPI 5</span>
+            <h4>Yüksek Dijital Bağımlılık</h4>
+            <h2 id="yuksek-bagimlilik">7.996</h2>
+            <p>
+              <code
+                >SELECT COUNT(*) FROM Uyku_Ve_Wellbeing WHERE
+                dijital_bagimlilik_skoru >= 80</code
+              >
+            </p>
+          </div>
+        </div>
+
+        <!-- 5 Grafik Alanı (Chart.js / Plotly vb.) -->
+        <div class="charts-grid">
+          <div class="card placeholder-box">
+            <span class="badge">Grafik 1 (Bar Chart)</span>
+
+            <h3>Mesleklere Göre Ortalama Wellbeing Skoru</h3>
+
+            <div class="chart-container">
+              <canvas id="chartStressByJob"></canvas>
+            </div>
+
+            <div class="query-info">
+              <strong>Kullanılan SQL Sorgusu:</strong>
+              <pre><code>
+SELECT m.meslek_adi,
+       ROUND(AVG(uw.wellbeing_skoru), 2) AS ort_skor
+FROM Kullanicilar k
+JOIN Meslekler m ON k.meslek_id = m.meslek_id
+JOIN Gunluk_Oturumlar go ON k.kullanici_id = go.kullanici_id
+JOIN Uyku_Ve_Wellbeing uw ON go.oturum_id = uw.oturum_id
+GROUP BY m.meslek_adi
+ORDER BY ort_skor DESC;
+        </code></pre>
+            </div>
+          </div>
+
+          <div class="card placeholder-box">
+            <span class="badge">Grafik 2 · Line Chart</span>
+            <h3>Uyku Süresi ve Gece Kullanım Trendi</h3>
+            <p class="chart-description">
+              Günlük ortalama uyku süresi ve gece dijital kullanım süresinin
+              karşılaştırılması.
+            </p>
+
+            <div style="position: relative; height: 380px">
+              <canvas id="chartSleepTrend"></canvas>
+            </div>
+
+            <div class="sql-preview">
+              <h4>SQL Sorgusu</h4>
+              <pre><code>SELECT
+                CAST(gor.kayit_tarihi AS DATE) AS tarih,
+                ROUND(AVG(uw.uyku_suresi_saat), 2) AS ort_uyku,
+                ROUND(AVG(uw.gece_kullanim_saat), 2) AS ort_gece_kullanim
+            FROM Gunluk_Oturumlar gor
+            JOIN Uyku_Ve_Wellbeing uw
+                ON gor.oturum_id = uw.oturum_id
+            GROUP BY CAST(gor.kayit_tarihi AS DATE)
+            ORDER BY tarih ASC;</code></pre>
+            </div>
+          </div>
+
+          <div class="card placeholder-box activity-share-card">
+            <div class="chart-header">
+              <div>
+                <span class="badge">Grafik 3 · Doughnut Chart</span>
+                <h3>Aktivite Türlerinin Zaman Dağılımı (%)</h3>
+                <p class="chart-description">
+                  Kayıtlı toplam sürelerin aktivite kategorilerine göre
+                  dağılımı.
+                </p>
+              </div>
+            </div>
+
+            <div class="activity-chart-container">
+              <canvas id="chartActivityShare"></canvas>
+            </div>
+
+            <div id="activityShareSummary" class="activity-summary"></div>
+
+            <div class="sql-preview">
+              <details class="sql-details">
+                <summary>SQL Sorgusunu Görüntüle</summary>
+
+                <pre><code>WITH AktiviteSureleri AS (
+    SELECT
+        ak.kategori_adi AS aktivite,
+        SUM(CAST(oa.sure_dakika AS FLOAT)) AS toplam_dakika
+    FROM Oturum_Aktiviteleri oa
+    JOIN Aktivite_Kategorileri ak
+        ON oa.kategori_id = ak.kategori_id
+    GROUP BY ak.kategori_adi
+),
+UykuSureleri AS (
+    SELECT
+        'Uyku' AS aktivite,
+        SUM(CAST(uw.uyku_suresi_saat AS FLOAT) * 60) AS toplam_dakika
+    FROM Gunluk_Oturumlar gor
+    JOIN Uyku_Ve_Wellbeing uw
+        ON gor.oturum_id = uw.oturum_id
+),
+TumAktiviteler AS (
+    SELECT aktivite, toplam_dakika FROM AktiviteSureleri
+    UNION ALL
+    SELECT aktivite, toplam_dakika FROM UykuSureleri
+),
+Toplamlar AS (
+    SELECT aktivite, SUM(toplam_dakika) AS toplam_dakika
+    FROM TumAktiviteler
+    GROUP BY aktivite
+)
+SELECT
+    aktivite,
+    ROUND(toplam_dakika, 2) AS toplam_dakika,
+    ROUND(
+        toplam_dakika / NULLIF(SUM(toplam_dakika) OVER(), 0) * 100,
+        2
+    ) AS yuzde
+FROM Toplamlar
+WHERE toplam_dakika > 0
+ORDER BY toplam_dakika DESC;</code></pre>
+              </details>
+            </div>
+          </div>
+
+          <div class="card placeholder-box scatter-chart-card">
+            <span class="badge">Grafik 4 · Scatter Plot</span>
+
+            <h3>Ekran Süresi vs. Dijital Bağımlılık Skoru</h3>
+
+            <p class="chart-description">
+              Ekran kullanım süresi ile dijital bağımlılık skoru arasındaki
+              dağılım.
+            </p>
+
+            <div class="scatter-chart-container">
+              <canvas id="chartScreenStress"></canvas>
+            </div>
+            <details class="sql-details">
+              <summary>SQL Sorgusunu Görüntüle</summary>
+
+              <pre><code>SELECT
+                  gor.oturum_id,
+                  SUM(cud.kullanim_saati) AS ekran_suresi,
+                  uw.dijital_bagimlilik_skoru AS bagimlilik_skoru
+              FROM Gunluk_Oturumlar gor
+              JOIN Cihaz_Kullanim_Detaylari cud
+                  ON gor.oturum_id = cud.oturum_id
+              JOIN Uyku_Ve_Wellbeing uw
+                  ON gor.oturum_id = uw.oturum_id
+              WHERE uw.dijital_bagimlilik_skoru IS NOT NULL
+              GROUP BY
+                  gor.oturum_id,
+                  uw.dijital_bagimlilik_skoru
+              ORDER BY gor.oturum_id;</code></pre>
+            </details>
+          </div>
+
+          <div class="card placeholder-box full-width">
+            <span class="badge">Grafik 5 (Heatmap)</span>
+
+            <h3>Aktivite Kategorilerine Göre Davranış Yoğunluğu</h3>
+
+            <p class="chart-description">
+              Haftanın günlerine göre aktivite kategorilerinin toplam süre
+              yoğunluğu.
+            </p>
+
+            <div id="activityHeatmap" class="heatmap-container"></div>
+
+            <div class="heatmap-legend">
+              <span>Düşük</span>
+              <div class="legend-gradient"></div>
+              <span>Yüksek</span>
+            </div>
+
+            <details class="sql-details">
+              <summary>SQL Sorgusunu Görüntüle</summary>
+
+              <pre><code>SELECT
+    ak.kategori_adi AS aktivite,
+    ((DATEDIFF(DAY, '19000101', go.kayit_tarihi) % 7 + 7) % 7) + 1 AS gun_no,
+    SUM(oa.sure_dakika) AS toplam_sure
+FROM Oturum_Aktiviteleri oa
+JOIN Aktivite_Kategorileri ak
+    ON oa.kategori_id = ak.kategori_id
+JOIN Gunluk_Oturumlar go
+    ON oa.oturum_id = go.oturum_id
+GROUP BY
+    ak.kategori_adi,
+    ((DATEDIFF(DAY, '19000101', go.kayit_tarihi) % 7 + 7) % 7) + 1
+ORDER BY gun_no, ak.kategori_adi;</code></pre>
+            </details>
+
+            <p id="activityHeatmapError" class="chart-error"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. SEKME: VERİ YÖNETİMİ (CRUD) -->
+      <section id="sql-panel" class="page-section">
+        <div class="page-header">
+          <h1>SQL Sorgulama ve İleri Analiz Ekranı</h1>
+          <p>
+            Önceden tanımlanmış SQL analizlerini inceleyin, çalıştırın ve
+            sonuçlarını canlı olarak görüntüleyin.
+          </p>
+        </div>
+
+        <!-- BİLEŞEN 1: SORGU LİSTESİ -->
+        <div class="card sql-query-list">
+          <span class="badge">Bileşen 1: Hazır Analiz Sorguları</span>
+
+          <div id="query-list" class="query-list">
+            <p class="query-loading">Sorgular yükleniyor...</p>
+          </div>
+        </div>
+
+        <!-- BİLEŞEN 2: SQL KODU -->
+        <div class="card sql-code-card">
+          <span class="badge">Bileşen 2: SQL Kod Önizleme</span>
+
+          <h3 id="selected-query-title">Henüz sorgu seçilmedi</h3>
+
+          <pre id="sql-code">
+            <code>SQL kodunu görüntülemek için bir sorgu seçin.</code>
+          </pre>
+
+          <button id="execute-query-btn" type="button">Sorguyu Çalıştır</button>
+        </div>
+
+        <!-- BİLEŞEN 3: CANLI SONUÇ -->
+        <div class="card sql-result-card">
+          <span class="badge">Bileşen 3: Canlı Sorgu Sonuçları</span>
+
+          <div class="result-summary">
+            <div>
+              <span>Kayıt Sayısı</span>
+              <h2 id="record-count">-</h2>
+            </div>
+
+            <div>
+              <span>Çalıştırma Durumu</span>
+              <h3 id="query-status">Bekleniyor</h3>
+            </div>
+          </div>
+
+          <div class="table-container">
+            <table id="query-result-table">
+              <thead></thead>
+              <tbody>
+                <tr>
+                  <td>Henüz sorgu çalıştırılmadı.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SEKME: VERİ YÖNETİMİ (CRUD) -->
+      <section id="crud-panel" class="page-section">
+        <div class="page-header">
+          <h1>Veri Ekleme, Güncelleme ve Silme</h1>
+          <p>
+            Veritabanı kayıtlarını yönetin, yeni veriler ekleyin ve mevcut
+            kayıtları güvenli şekilde düzenleyin.
+          </p>
+        </div>
+
+        <!-- CRUD Statistics -->
+        <div class="crud-stats-grid">
+          <div class="card">
+            <span class="badge">INSERT</span>
+            <h3>Yeni Kayıt</h3>
+            <p>Veritabanına yeni kayıt ekleyin.</p>
+            <button id="open-insert-modal">Kayıt Ekle</button>
+          </div>
+
+          <div class="card">
+            <span class="badge">UPDATE</span>
+            <h3>Kayıt Güncelle</h3>
+            <p>Mevcut kayıtların bilgilerini düzenleyin.</p>
+            <button id="open-update-modal">Kayıt Güncelle</button>
+          </div>
+
+          <div class="card">
+            <span class="badge">DELETE</span>
+            <h3>Kayıt Sil</h3>
+            <p>Seçilen kaydı veritabanından silin.</p>
+            <button id="open-delete-modal">Kayıt Sil</button>
+          </div>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="card crud-search-card">
+          <h3>Kayıt Arama ve Listeleme</h3>
+
+          <div class="crud-search-controls">
+            <input
+              type="text"
+              id="crud-search"
+              placeholder="Kullanıcı ID, meslek veya cinsiyet ara..."
+            />
+
+            <select id="crud-table-select">
+              <option value="Kullanicilar">Kullanıcılar</option>
+              <option value="Gunluk_Oturumlar">Günlük Oturumlar</option>
+              <option value="Uyku_Ve_Wellbeing">Uyku ve Wellbeing</option>
+              <option value="Cihaz_Kullanim_Detaylari">
+                Cihaz Kullanım Detayları
+              </option>
+            </select>
+
+            <button id="crud-search-btn">Ara</button>
+          </div>
+        </div>
+
+        <!-- Records Table -->
+        <div class="card crud-table-card">
+          <div class="crud-table-header">
+            <h3>Veritabanı Kayıtları</h3>
+            <span id="crud-record-count">0 kayıt</span>
+          </div>
+
+          <div class="table-responsive">
+            <table id="crud-records-table">
+              <thead></thead>
+              <tbody>
+                <tr>
+                  <td colspan="100%">Kayıtlar yükleniyor...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="crud-pagination"></div>
+        </div>
+
+        <!-- Notifications -->
+        <div id="crud-toast" role="status" aria-live="polite"></div>
+      </section>
+
+      <!-- 4. SEKME: İŞ KURALLARI & TEST -->
+
+      <section id="business-rules" class="page-section">
+        <div class="page-header">
+          <h1>Canlı İş Kuralları ve Test Senaryoları</h1>
+          <p>
+            Veritabanı bütünlüğünü koruyan iş kurallarını yönetin, test
+            senaryolarını çalıştırın ve sonuçları inceleyin.
+          </p>
+        </div>
+
+        <!-- Özet Kartları -->
+        <div class="stats-grid business-rule-stats">
+          <div class="stat-card">
+            <span class="stat-label">Toplam Kural</span>
+            <h2 id="total-rules">10</h2>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Uygulanan Kurallar</span>
+            <h2 id="active-rules">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Başarılı Testler</span>
+            <h2 id="successful-tests">0</h2>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Başarısız Testler</span>
+            <h2 id="failed-tests">0</h2>
+          </div>
+        </div>
+
+        <!-- İş Kuralları -->
+        <div class="card business-rules-card">
+          <div class="section-heading">
+            <div>
+              <h2>İş Kuralları</h2>
+              <p>Veritabanında tanımlanan bütünlük ve doğrulama kuralları.</p>
+            </div>
+
+            <button id="run-all-rule-tests" class="btn-primary">
+              Tüm Testleri Çalıştır
+            </button>
+          </div>
+
+          <div class="table-container">
+            <table id="business-rules-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Kural Adı</th>
+                  <th>Tür</th>
+                  <th>Açıklama</th>
+                  <th>Durum</th>
+                  <th>İşlem</th>
+                </tr>
+              </thead>
+
+              <tbody id="business-rules-body">
+                <!-- JavaScript ile doldurulacak -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Test Sonuçları -->
+        <div class="card business-test-card">
+          <div class="section-heading">
+            <div>
+              <h2>Test Sonuçları</h2>
+              <p>Çalıştırılan testlerin sonuçları burada görüntülenir.</p>
+            </div>
+
+            <button id="clear-rule-results" class="btn-secondary">
+              Sonuçları Temizle
+            </button>
+          </div>
+
+          <div id="business-rule-results">
+            <div class="empty-state">Henüz test çalıştırılmadı.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SEKME: VERİTABANI & ER YAPISI -->
+
+      <section id="schema-info" class="page-section">
+        <div class="page-header">
+          <div>
+            <span class="section-eyebrow">DATABASE ARCHITECTURE</span>
+            <h1>Veritabanı Şeması ve Proje Dokümantasyonu</h1>
+            <p>
+              İlişkisel veritabanı mimarisi, tablo yapıları, sütunlar ve
+              tablolar arası bağlantılar.
+            </p>
+          </div>
+        </div>
+
+        <!-- GENEL İSTATİSTİKLER -->
+        <div class="schema-stats-grid">
+          <div class="card schema-stat-card">
+            <div class="schema-stat-icon">▦</div>
+            <div>
+              <span>Toplam Tablo</span>
+              <h2>10</h2>
+              <small>İlişkisel tablolar</small>
+            </div>
+          </div>
+
+          <div class="card schema-stat-card">
+            <div class="schema-stat-icon">⌁</div>
+            <div>
+              <span>Foreign Key</span>
+              <h2>10</h2>
+              <small>Tanımlı ilişkiler</small>
+            </div>
+          </div>
+
+          <div class="card schema-stat-card">
+            <div class="schema-stat-icon">◇</div>
+            <div>
+              <span>Veri Alanları</span>
+              <h2>40+</h2>
+              <small>Tablo sütunları</small>
+            </div>
+          </div>
+
+          <div class="card schema-stat-card">
+            <div class="schema-stat-icon">▤</div>
+            <div>
+              <span>İlişki Türleri</span>
+              <h2>1-N / N-M</h2>
+              <small>İlişkisel yapı</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- TABLO YAPILARI -->
+        <div class="card schema-main-card">
+          <div class="schema-card-header">
+            <div>
+              <h2>Tablo Yapıları</h2>
+              <p>Tabloların sütunlarını ve veri türlerini inceleyin.</p>
+            </div>
+            <span class="badge">10 TABLO</span>
+          </div>
+
+          <div class="schema-tables-grid">
+            <!-- KULLANICILAR -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">USER MANAGEMENT</span>
+                  <h3>Kullanicilar</h3>
+                </div>
+                <span class="schema-column-count">8 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>kullanici_id</strong><span>int</span></div>
+                <div><strong>yas</strong><span>int</span></div>
+                <div><strong>cinsiyet</strong><span>nvarchar</span></div>
+                <div><strong>meslek_id</strong><span>int</span></div>
+                <div><strong>egitim_id</strong><span>int</span></div>
+                <div><strong>calisma_duzeni</strong><span>nvarchar</span></div>
+                <div><strong>uzaktan_calisma</strong><span>bit</span></div>
+                <div>
+                  <strong>olusturma_tarihi</strong><span>datetime2</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- MESLEKLER -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">USER MANAGEMENT</span>
+                  <h3>Meslekler</h3>
+                </div>
+                <span class="schema-column-count">2 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>meslek_id</strong><span>int</span></div>
+                <div><strong>meslek_adi</strong><span>nvarchar</span></div>
+              </div>
+            </div>
+
+            <!-- EĞİTİM SEVİYELERİ -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">USER MANAGEMENT</span>
+                  <h3>Egitim_Seviyeleri</h3>
+                </div>
+                <span class="schema-column-count">2 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>egitim_id</strong><span>int</span></div>
+                <div><strong>seviye_adi</strong><span>nvarchar</span></div>
+              </div>
+            </div>
+
+            <!-- GÜNLÜK OTURUMLAR -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">SESSION MANAGEMENT</span>
+                  <h3>Gunluk_Oturumlar</h3>
+                </div>
+                <span class="schema-column-count">7 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>oturum_id</strong><span>int</span></div>
+                <div><strong>kullanici_id</strong><span>int</span></div>
+                <div><strong>kayit_tarihi</strong><span>date</span></div>
+                <div><strong>hafta_sonu_mu</strong><span>bit</span></div>
+                <div><strong>sinav_donemi_mi</strong><span>bit</span></div>
+                <div>
+                  <strong>rutin_tutarlilik_skoru</strong><span>decimal</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- CİHAZ TÜRLERİ -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">DEVICE MANAGEMENT</span>
+                  <h3>Cihaz_Turleri</h3>
+                </div>
+                <span class="schema-column-count">2 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>cihaz_id</strong><span>int</span></div>
+                <div><strong>cihaz_adi</strong><span>nvarchar</span></div>
+              </div>
+            </div>
+
+            <!-- KULLANICI CİHAZLARI -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">DEVICE MANAGEMENT</span>
+                  <h3>Kullanici_Cihazlari</h3>
+                </div>
+                <span class="schema-column-count">3 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>kullanici_id</strong><span>int</span></div>
+                <div><strong>cihaz_id</strong><span>int</span></div>
+                <div><strong>birincil_cihaz_mi</strong><span>bit</span></div>
+              </div>
+            </div>
+
+            <!-- CİHAZ KULLANIM DETAYLARI -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">DEVICE MANAGEMENT</span>
+                  <h3>Cihaz_Kullanim_Detaylari</h3>
+                </div>
+                <span class="schema-column-count">6 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>kullanim_id</strong><span>int</span></div>
+                <div><strong>oturum_id</strong><span>int</span></div>
+                <div><strong>cihaz_id</strong><span>int</span></div>
+                <div><strong>kullanim_saati</strong><span>decimal</span></div>
+                <div><strong>ekran_acma_sayisi</strong><span>int</span></div>
+                <div><strong>gunluk_bildirim</strong><span>int</span></div>
+              </div>
+            </div>
+
+            <!-- AKTİVİTE KATEGORİLERİ -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">ACTIVITY MANAGEMENT</span>
+                  <h3>Aktivite_Kategorileri</h3>
+                </div>
+                <span class="schema-column-count">2 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>kategori_id</strong><span>int</span></div>
+                <div><strong>kategori_adi</strong><span>nvarchar</span></div>
+              </div>
+            </div>
+
+            <!-- OTURUM AKTİVİTELERİ -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">ACTIVITY MANAGEMENT</span>
+                  <h3>Oturum_Aktiviteleri</h3>
+                </div>
+                <span class="schema-column-count">4 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>aktivite_kayit_id</strong><span>int</span></div>
+                <div><strong>oturum_id</strong><span>int</span></div>
+                <div><strong>kategori_id</strong><span>int</span></div>
+                <div><strong>sure_dakika</strong><span>int</span></div>
+              </div>
+            </div>
+
+            <!-- UYKU VE WELLBEING -->
+            <div class="schema-table-card">
+              <div class="schema-table-heading">
+                <div>
+                  <span class="schema-table-category">WELLBEING ANALYSIS</span>
+                  <h3>Uyku_Ve_Wellbeing</h3>
+                </div>
+                <span class="schema-column-count">7 Alan</span>
+              </div>
+
+              <div class="schema-columns">
+                <div><strong>olcum_id</strong><span>int</span></div>
+                <div><strong>oturum_id</strong><span>int</span></div>
+                <div><strong>uyku_suresi_saat</strong><span>decimal</span></div>
+                <div>
+                  <strong>gece_kullanim_saat</strong><span>decimal</span>
+                </div>
+                <div><strong>wellbeing_skoru</strong><span>decimal</span></div>
+                <div>
+                  <strong>wellbeing_kategorisi</strong><span>nvarchar</span>
+                </div>
+                <div>
+                  <strong>dijital_bagimlilik_skoru</strong><span>decimal</span>
+                </div>
+                <div><strong>odaklanma_skoru</strong><span>decimal</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TABLOLAR ARASI İLİŞKİLER -->
+        <div class="card schema-main-card">
+          <div class="schema-card-header">
+            <div>
+              <h2>Tablolar Arası İlişkiler</h2>
+              <p>SQL Server üzerinde tanımlanmış Foreign Key bağlantıları.</p>
+            </div>
+            <span class="badge">10 İLİŞKİ</span>
+          </div>
+
+          <div class="schema-relations-list">
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Meslekler</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Kullanicilar</span>
+              <small>meslek_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Egitim_Seviyeleri</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Kullanicilar</span>
+              <small>egitim_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Kullanicilar</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Gunluk_Oturumlar</span>
+              <small>kullanici_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Kullanicilar</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Kullanici_Cihazlari</span>
+              <small>kullanici_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Cihaz_Turleri</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Kullanici_Cihazlari</span>
+              <small>cihaz_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Cihaz_Turleri</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table"
+                >Cihaz_Kullanim_Detaylari</span
+              >
+              <small>cihaz_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Gunluk_Oturumlar</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table"
+                >Cihaz_Kullanim_Detaylari</span
+              >
+              <small>oturum_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Gunluk_Oturumlar</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Oturum_Aktiviteleri</span>
+              <small>oturum_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Aktivite_Kategorileri</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Oturum_Aktiviteleri</span>
+              <small>kategori_id</small>
+            </div>
+
+            <div class="schema-relation-item">
+              <span class="schema-relation-table">Gunluk_Oturumlar</span>
+              <span class="schema-relation-arrow">1 → N</span>
+              <span class="schema-relation-table">Uyku_Ve_Wellbeing</span>
+              <small>oturum_id</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- MİMARİ AÇIKLAMA -->
+        <div class="card schema-main-card">
+          <div class="schema-card-header">
+            <div>
+              <h2>Veritabanı Mimari Özeti</h2>
+              <p>İlişkisel modelin temel tasarım özellikleri.</p>
+            </div>
+          </div>
+
+          <div class="schema-info-grid">
+            <div class="schema-info-item">
+              <strong>Merkezi Tablo</strong>
+              <p>Gunluk_Oturumlar</p>
+              <small>Oturum bazlı verilerin bağlantı noktası.</small>
+            </div>
+
+            <div class="schema-info-item">
+              <strong>N-M İlişkisi</strong>
+              <p>Kullanicilar ↔ Cihaz_Turleri</p>
+              <small>Kullanici_Cihazlari ara tablosuyla kurulur.</small>
+            </div>
+
+            <div class="schema-info-item">
+              <strong>Veri Analizi</strong>
+              <p>Uyku_Ve_Wellbeing</p>
+              <small>Uyku, dijital bağımlılık ve wellbeing ölçümleri.</small>
+            </div>
+
+            <div class="schema-info-item">
+              <strong>Aktivite Analizi</strong>
+              <p>Oturum_Aktiviteleri</p>
+              <small>Oturum ve aktivite kategorisi ilişkisi.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </body>
+</html>

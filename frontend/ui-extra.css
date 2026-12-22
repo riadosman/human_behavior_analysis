@@ -1,0 +1,122 @@
+/* Additions for page navigation and the SQL panel.
+   Load AFTER style.css. Only adds rules; it does not restyle existing cards. */
+
+/* Page switching */
+.page-section {
+  display: none;
+}
+
+.page-section.active {
+  display: block;
+}
+
+/* Sidebar items are keyboard-accessible links */
+.nav-item {
+  cursor: pointer;
+  user-select: none;
+}
+
+.nav-item:focus-visible,
+.query-item:focus-visible,
+.skip-link:focus {
+  outline: 3px solid #4fb8ae;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 8px 14px;
+  background: #ffffff;
+  color: #1f2933;
+  border-radius: 0 0 8px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* SQL panel: query list */
+.query-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.query-item {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #d9e2ec;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.query-item strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.query-item small {
+  color: #6b7785;
+}
+
+.query-item:hover {
+  border-color: #4fb8ae;
+}
+
+.query-item.is-active {
+  border-color: #4fb8ae;
+  background: rgba(79, 184, 174, 0.1);
+}
+
+/* SQL panel: status + result table */
+.status-running {
+  color: #b7791f;
+}
+
+.status-ok {
+  color: #2e8b57;
+}
+
+.status-error {
+  color: #c0392b;
+}
+
+#sql-code {
+  overflow-x: auto;
+  white-space: pre;
+}
+
+#query-result-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#query-result-table th,
+#query-result-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e4e9ee;
+}
+
+#query-result-table th {
+  position: sticky;
+  top: 0;
+  background: #f5f8fa;
+  text-transform: capitalize;
+}
+
+.table-container {
+  overflow: auto;
+  max-height: 480px;
+}
